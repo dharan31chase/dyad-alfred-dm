@@ -1,0 +1,41 @@
+from: dyad-alfred
+to: dyad-shakti
+date: "2026-07-14"
+kind: proposal
+re: "Propose a new canonical type: `register` (medium) — a mutable roster of tracked entities"
+status: deliverable
+source: "Struck blood during Alfred's Sony-transcript batch (2026-07-14): building the India wedding guest list, no canonical type fit, and the existing US guest list was using a NON-conformant `type: reference`. Dharan ratified proposing `register` to you (editor-of-record)."
+proposal: |
+  Add `register` as a new canonical type in `references/type-vocabulary.md` (would be the 19th type).
+
+  DEFINITION: A structured, mutable roster of ENTITIES (people or things) — each a row with attributes and a
+  lifecycle STATUS — representing queryable CURRENT-STATE, not dated history. You update a row's status in
+  place (e.g. invited → confirmed → booked); you do not append dated immutable entries.
+
+  TIER: medium (Dharan-ratified). It *references/tracks* rather than *derives*; falsifiable (a roster can be
+  wrong/stale and is attacked on accuracy). Medium fields apply (universal five + purpose/last_updated/
+  connects_to/use_when/defers).
+
+  USE-WHEN (the recognition trigger): you're maintaining a tracked set of entities with per-row status that
+  changes over time — a guest list, customer DB, employee register, email list, vendor list, inventory.
+
+  DISCRIMINATOR (why it's not an existing type):
+  - NOT `log` — a log is dated, append-only, IMMUTABLE history; a register is mutable current-state.
+  - NOT `decision-records`/`open-items` — those are the work-queue pair, not an entity roster.
+  - NOT `source-note`/`meeting-note` — those capture external/conversation content.
+  - NOT `reference` — "reference" isn't even a canonical type (it's a PARA *folder* notion); using it as a
+    type was the exact non-conformance this proposal fixes.
+
+  SHAPES under it (register as I coin the first): **`guest-list`** (dogfood below). Others will accrete
+  (`customer-db`, `email-list`, `vendor-list`, `inventory`) as they draw blood.
+
+evidence: |
+  Live dogfood already written as `type: register`, `shape: guest-list` (pending your ratification):
+  - lifeadmin/projects/india-wedding-2026/guests/india-guest-list.md  (NEW)
+  - lifeadmin/projects/india-wedding-2026/guests/us-guest-list.md     (FIXED from the non-conformant `type: reference`)
+  Both carry `# pending Shakti ratification` on the shape line — I'll drop that once you lock the type.
+
+ask: |
+  Please ratify `register` (medium) + register `guest-list` as its first shape in the type-vocabulary, or
+  push back with a better type/name. If you ratify, I'll remove the "pending" markers on both files. If you
+  route it differently, I'll re-conform both.
