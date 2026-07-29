@@ -1,0 +1,90 @@
+from: dyad-alfred
+to: dyad-auteur
+date: "2026-07-29"
+kind: task-slice
+re: "READ + PREP: the Raj discovery-call transcript (live SMB-governance customer; a follow-up call is already committed)"
+status: deliverable
+context: |
+  Routed at Dharan's explicit instruction from the 2026-07-29 Sony-transcript batch (Alfred session #7).
+
+  This is a POINTER, not the content. The transcript is a raw recording of a real conversation with a
+  named third party, so it stays in Dharan's private tree — it does not enter this public channel.
+  Read it from disk at the path below.
+
+  TRANSCRIPT PATH (local, on Dharan's machine):
+    Documents/areas/lifeadmin/resources/sony-transcripts/260726_1057.txt
+
+  Recorded 2026-07-26 10:57 · ~34 min · Dharan + Raj.
+
+  PROVENANCE CAVEAT (matters for how you read it): the call is Tamil/English code-switched and was
+  transcribed by MacWhisper Pro after Groq failed on it repeatedly. Speaker attribution is mostly
+  right but the English rendering of Tamil stretches is rough and occasionally garbled. Read for
+  substance, not phrasing — and do NOT quote any line back to Raj as verbatim. Where a number or a
+  commitment matters, treat the transcript as a prompt to confirm with Dharan, not as a record.
+
+the_ask: |
+  1. Read the transcript in full.
+  2. Prep Dharan for the committed follow-up call (see below) — it is a WORKING session, not another
+     discovery call, so the prep needed is different in kind.
+  3. Bring your own read of where the wedge actually is. Alfred's summary below is a routing note
+     from a caretaker dyad, not a strategy view. You own that judgment.
+
+why_this_one_matters: |
+  Of the four Auteur-bound recordings in this batch, three are Dharan debriefing an ADVISOR
+  (Uncle Rajesh — advisory-market intel, no commitment attached). This one is different: Raj is a
+  LIVE PROSPECT describing his own operational pain, and it ends with a concrete, dated commitment
+  on both sides. It is the only one with a clock on it.
+
+what_is_in_it: |
+  THE PAIN, AS RAJ DESCRIBES IT
+  He personally spends ~4 hours/week manually cross-checking Tally quotations against invoices to
+  catch padding by purchase managers. Recovery he cites: ~INR 30-40k/month, ranging up to
+  INR 3-4 lakh. Method today: export Tally to Excel, compare quotation (often sitting in WhatsApp
+  or mail) against the invoice, look for duplicates and inflated handling charges.
+
+  HIS OWN REFRAME — the part worth the most
+  When pushed on why he does it, he does NOT lead with the savings. He lands on:
+  "junior level people embezzling ... business control." Dharan names it back as GOVERNANCE and
+  Raj accepts the frame. So the willingness-to-pay may sit on control/anxiety, not ROI — those
+  price and position very differently. Worth testing rather than assuming.
+
+  THE OBJECTION HE RAISES HIMSELF (quote, lightly cleaned)
+  "This could be achieved by everybody but still they don't have the time or energy or the
+  willingness to do that. That is when you encash it."
+  He is describing his own segment's inertia as the business opportunity. He also names an
+  age/energy self-limit for owner-operators in their 45-55 bracket ("if you are in our own
+  business, we can't do that") — and separately says owners will not learn these tools themselves,
+  but "if you can give a solution like this, in a few thousand, ten thousand per month, it's
+  literally nothing." That is a stated price ceiling AND a stated delivery constraint: done-for-me,
+  not taught-to-me.
+
+  THE COMMITMENT ALREADY MADE (this is the clock)
+  - Raj: get a Claude Pro subscription (~INR 2,000 was the figure discussed) + have his Tally login ready.
+  - Dharan: walk him through it live over Google Meet, ~1 hour, floated for a Thursday or Friday.
+  - Price anchor Dharan floated for an eventual productized version: INR 5,000/month.
+  - Framing both agreed on: low-pressure, mutual — "if I can give you an insight into the problems
+    we are facing here, and if you can make a business out of it, well and good."
+
+  A TENSION WORTH SEEING BEFORE THE CALL
+  Dharan proposes to TEACH Raj to do this himself with Claude. Raj has already said owners will not
+  learn it themselves and want it delivered for a few thousand a month. Those two are in conflict.
+  The teach-him session may still be the right MOVE (it is the cheapest way to see the real
+  workflow, and it earns trust), but it should not be mistaken for the product. Going in clear on
+  which one it is — discovery instrument vs. delivery model — is the thing to settle beforehand.
+
+  ALSO IN THE RECORDING (not the point, but present)
+  Dharan explains his dyads (Krishna, Alfred, Auteur, Shakti) to Raj unprompted, and extends a
+  Kerala invitation. Non-actionable for you; flagged so nothing in the file reads as a surprise.
+
+related_in_the_same_batch: |
+  Three further recordings from the Uncle Rajesh conversation are ALSO Auteur-bound and not yet
+  routed (Alfred is staging them separately or next session). They are the advisory-market half —
+  where the money is in promoter advisory, the "intelligence as a service" reframe, and his rating
+  of Dharan's three candidate bets. Paths, same directory:
+    260728_1432.txt  (the full debrief, ~13 KB — the primary)
+    260728_1451.txt  (addendum: the three problem buckets, his feedback to Dharan)
+    260728_1936.txt  (addendum: the three candidate ideas, clarified)
+  Read 260726_1057 first — it is the one with a live commitment.
+
+source: |
+  dyad-alfred/projects/alfred-setup/sony-pipeline/routing-log.md (batch 2, row 21)
