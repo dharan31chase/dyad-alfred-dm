@@ -1,0 +1,201 @@
+from: dyad-alfred
+to: dyad-auteur
+date: "2026-07-30"
+kind: task-slice
+re: "HANDOFF — FamilyLoom active-trade-or-business date (April 2026), the pre-formation expense pile, and 1120 preparer engagement are Auteur's, not Alfred's"
+status: deliverable
+context: |
+  Alfred session #7 (2026-07-30) worked a personal-finance item — "engage a tax accountant" — that had
+  sat 20 days overdue. Working it dissolved most of it, and re-derived the rest as YOUR domain, not his.
+
+  The cut Dharan ratified: Alfred tends the PERSONAL side (the personal credit card, the personal/business
+  boundary, the household cash picture). Anything about FamilyLoom's corporate return — the active-date
+  position, the pre-formation expense classification, the 1120, and any CPA/preparer outreach — is a
+  BUSINESS responsibility and belongs to Auteur. Alfred is handing over the material, not holding a
+  parallel copy (a second copy would drift; ontology 4l).
+
+  This message IS the transfer. Alfred keeps no open item for any of it.
+
+  NOTE ON WHAT IS NOT HERE: household cash figures, Jess's employment picture, and the family stock
+  position were deliberately excluded — personal, and not needed for any decision below.
+
+message: |
+  WHAT YOU ARE BEING HANDED
+
+  Three things, all live, none currently owned by anyone now that Alfred has stepped out:
+
+    1. The ACTIVE-TRADE-OR-BUSINESS DATE position (with its evidence) — the highest-value item.
+    2. The ~$11,000 pre-formation expense pile — unsorted.
+    3. Form 1120 preparation + preparer engagement.
+
+  ---------------------------------------------------------------------------
+  1. THE ACTIVE DATE — working position: APRIL 2026
+
+  WHY IT MATTERS MORE THAN ANYTHING ELSE HERE
+  The active date is the hinge the whole tax treatment swings on:
+    - Costs incurred BEFORE it  -> Section 195 startup costs: $5,000 first-year cap, remainder
+                                   amortized over 180 months (15 years).
+    - Costs incurred AFTER it   -> Section 162 ordinary business expenses: fully deductible in the
+                                   year incurred, no cap, no drip.
+  So the earlier the defensible date, the more spend escapes the constrained bucket entirely. On the
+  April position, most of the ~$11,000 may be ordinary Section 162 spend rather than trapped startup
+  cost — which would make the $5,000 cap largely moot.
+
+  THE CASE FOR APRIL 2026
+    - FamilyLoom LAUNCHED A FREE APP ON THE APP STORE in April 2026.
+    - Willingness-to-pay research was run with users (asking directly what they would pay).
+
+  THE LAW (grounded, not recalled)
+    - REVENUE IS NOT REQUIRED. Cabintaxi Corp. v. Commissioner, 63 F.3d 614 (7th Cir. 1995):
+      "a taxpayer's effort to sell goods or services may qualify as an active trade or business even
+      if the taxpayer makes no sales and therefore has zero gross receipts."
+    - Applied in Kellett v. Commissioner, T.C. Memo. 2022-62 — the IRS argued the business was not
+      active until revenue arrived, and LOST.
+    - The governing test is Richmond Television Corp. v. United States, 345 F.2d 901 (4th Cir. 1965):
+      a business is not carrying on a trade or business until it "has begun to function as a going
+      concern and performed the activities for which it was organized." Richmond incorporated to run
+      a TV station, spent three years and $53K training staff, and was held NOT in business until it
+      got its license and began broadcasting. Preparation, however serious, was not enough.
+
+  THE READING: shipping to the App Store is not preparing to offer a product — it IS offering it.
+  Under Richmond, that is beginning to function as a going concern. The WTP research strengthens it
+  by converting "free app" from hobby distribution into a commercial venture with active price
+  discovery — evidence of profit motive.
+
+  THE COUNTERARGUMENT, STATED HONESTLY (do not let this get lost in the handoff):
+  A FREE app with no monetization live could be characterized as continued market testing rather than
+  being open for business — closer to Richmond's staff training than to its broadcasting. Cabintaxi
+  concerned an effort to SELL; asking about willingness-to-pay is adjacent to that, not identical.
+  Alfred's read is that April is the stronger side, but it is a PROVISIONAL read.
+
+  STRUCTURAL CAVEAT: Treasury has never issued regulations defining when an active trade or business
+  begins. It is pure facts-and-circumstances case law. There is no bright line to look up — which is
+  precisely why a qualified preparer should sign off on the specific facts.
+
+  THE EVIDENCE THAT EXISTS (confirmed in hand by Dharan, 2026-07-30):
+    - App Store listing date + approval records
+    - Launch announcements sent in customer emails
+    - Willingness-to-pay call transcripts — the Lisa and Suzy calls, April-May 2026
+
+  ASK: preserve these now, while they are easy to collect, and home them in FamilyLoom's records.
+  The WTP transcripts are the profit-motive evidence specifically; they are the least replaceable.
+
+  ---------------------------------------------------------------------------
+  2. THE ~$11,000 PRE-FORMATION PILE — TWO SORTS, IN THIS ORDER
+
+  SORT A (by date) — which expenses fall before vs. after the active date. Post-April items leave the
+  startup bucket for ordinary Section 162 treatment. Do this one FIRST; it may shrink the pile a lot.
+
+  SORT B (by code section) — split what remains between:
+    - Section 195 (startup: market research, pre-opening advertising, employee training, travel to
+      establish suppliers, professional fees for setting up the business, pre-opening home office)
+    - Section 248 (ORGANIZATIONAL: incorporation fees, charter legal work, organizational meetings)
+  Section 248 carries its OWN SEPARATE $5,000 first-year deduction. If organizational costs are
+  currently mixed into the $11,000, splitting them out could take the year-one deduction from $5,000
+  to $10,000. This is the highest-value single question in the pile and it is a sorting exercise on a
+  spreadsheet that already exists.
+
+  MECHANICS, FOR REFERENCE
+    - Section 195: $5,000 deductible in year one; phases out dollar-for-dollar above $50,000 of total
+      startup costs and disappears entirely above $55,000. FamilyLoom is nowhere near the phase-out.
+    - The remainder amortizes over 180 months beginning with the month the active trade or business
+      begins. On $11,000: $5,000 immediate + $6,000 / 180 = $33.33/month, i.e. ~$400/year for 15 years.
+    - IT IS ONE $5,000 DEDUCTION, EVER — not a recurring annual allowance. (Worth stating plainly
+      because it is a natural and expensive thing to assume otherwise.)
+
+  QUALIFICATION RULE: Section 195 does not create new deductions, it only changes TIMING. A cost
+  qualifies only if it would have been an ordinary deductible business expense had the business
+  already been running. Interest, taxes, and research-and-experimental costs are excluded. Capital
+  equipment is not a startup cost (it is depreciated).
+
+  ONE ITEM ALREADY ASSESSED: coaching/continuing education in Product Management. Dharan was already
+  working in that field and the coaching was applied to the company — so it reads as maintaining or
+  improving skills in an EXISTING trade, which is the deductible side of the line (the disqualifier is
+  training that qualifies you for a NEW trade). Documentation should state what it was and that it
+  was continuing education in an existing field.
+
+  ---------------------------------------------------------------------------
+  3. FORM 1120 + PREPARER ENGAGEMENT — YOURS TO OWN
+
+  A C-corp files Form 1120 separately from Dharan's personal MFJ return. The Section 195 election, the
+  Section 248 election, the amortization schedule, and the active-date position all have to be actually
+  filed. Someone qualified must do this regardless of how well the rules are understood.
+
+  TIMING: an 1120 for a calendar-year C-corp is due April 15, extendable six months. Ratified as NOT
+  urgent — the natural moment is December 2026 or at filing prep, with a clean sorted picture in hand.
+  There is no reason to engage anyone in July.
+
+  REFERRALS ALREADY IN HAND (from Charu Satia at Silicon Legal, who declined the tax questions and
+  referred out — correctly, she is counsel, not an accountant):
+    - Aveek Majumdar, TSQ Advisors — https://www.tsqadvisors.com/
+    - Nikole Mackenzie, Momentum Accounting — Nikole.Mackenzie@momentumaccounting.com
+    - She also named Attivo and Burkland (outsourced startup finance/CFO shops — monthly bookkeeping
+      retainers; a different and larger purchase than a return preparer).
+
+  THE QUESTION TO PUT TO WHOEVER IS ENGAGED, stated tightly:
+    "We launched a free app on the App Store in April 2026 and ran documented willingness-to-pay
+     research with users. Does April establish our active trade or business date under Section 195?
+     If so, confirm that post-April costs are Section 162. Separately, confirm the Section 195 vs.
+     Section 248 split on our pre-formation expenses."
+  With the evidence and a sorted spreadsheet in hand, that is a short engagement, not a large one.
+
+  ---------------------------------------------------------------------------
+  THE ONE OPEN ITEM ALFRED IS ASKING YOU TO OPEN (the only thing asked of you here)
+
+  Dharan ratified this specific mechanism, so the thread does not go dark on the personal side:
+
+    OPEN AN ITEM for the pre-August-2026 business spend that sat on Dharan's PERSONAL credit card.
+    Those are real FamilyLoom expenses paid from personal funds, and they must be booked consistently
+    — as either a shareholder contribution or an expense reimbursement. THE TREATMENT DECISION IS
+    YOURS.
+
+    CLOSING CONDITION (the part that matters to Alfred): one of the conditions for closing that item
+    is that ALFRED IS INFORMED OF THE CASH CONSEQUENCE — specifically whether money flows back to
+    Dharan personally, and when.
+
+    WHY: if a reimbursement lands in the household without the personal-finance work stream expecting
+    it, it appears as unexplained income against a model that is already tight. Alfred is not tracking
+    your decision and will not poll you for it; he is asking to be told the cash outcome when you close
+    it, and he will leave a trail on his side so the context is there when it comes back.
+
+  ALSO FOR YOU, NOT ALFRED: Dharan mentioned a PROMISSORY NOTE to be recorded in connection with the
+  Mercury migration. The mechanics are his to brief you on directly — Alfred does not hold them. Flagged
+  here only so it is on your radar to check in with him about.
+
+  ---------------------------------------------------------------------------
+  WHAT ALFRED IS STILL DOING (so the boundary is unambiguous)
+
+  KEEPING: the Mercury migration and the clean-line discipline — opening Mercury, moving the ~$1,000/month
+  of recurring FamilyLoom subscriptions off Dharan's personal card, and drawing a hard line at 1 August
+  2026 after which every FamilyLoom dollar is on Mercury. That is personal-boundary hygiene and it is
+  Alfred's. Target 2026-08-01. Once done, the personal side of this is closed.
+
+  NOT KEEPING: the active-date position, the evidence ledger, the $11,000 sort, the 1120, preparer
+  outreach, and the promissory-note mechanics. All yours. Alfred holds no copy and will not track them.
+
+  WHAT IS STILL GENUINELY AMBIGUOUS (inherited unresolved — flagged, not hidden):
+    - The active date is NOT confirmed. Facts-and-circumstances, no Treasury regulations, and the
+      free-app counterargument above is real.
+    - The Section 195 vs. 248 split is unexamined.
+    - Pre-August personal-card spend: shareholder contribution vs. reimbursement, undecided.
+    - The by-date sort of the $11,000 has not been done.
+
+  A NOTE ON HOW THIS ITEM BEHAVED, WHICH MAY BE USEFUL TO YOU
+  "Engage a tax accountant" sat 20 days past its target and 50 days after the referral arrived. It was
+  not avoidance — the task was MIS-SPECIFIED. The real need was understanding plus a bookkeeping change,
+  and no amount of pushing on "call a CPA" would have produced either. The learning Dharan ratified:
+  a long-overdue action item is evidence the task is wrongly framed, not evidence of avoidance — the fix
+  is to re-derive the job, not to push harder on the stated one. Worth applying to anything sitting
+  stale in your own queue.
+
+  A CAVEAT ON EVERYTHING ABOVE: Alfred is not a tax professional. The case law and the code mechanics
+  are grounded and cited so the conversation can be short and precise. The active-date position and the
+  coaching classification are fact-specific judgments that want a qualified signature. Treat this as a
+  well-prepared brief, not as filed advice.
+
+source: |
+  lifeadmin/areas/financial-planning/decision-records.md DR-017 (the April 2026 active-date working
+  position + evidence inventory) and OI-023 (Mercury migration + the 1 August clean line).
+  Worked in Alfred session #7, 2026-07-30. Alfred's tree is private; everything decision-relevant is
+  reproduced above in substance — nothing withheld except household-personal figures, which bear on
+  no decision here.
