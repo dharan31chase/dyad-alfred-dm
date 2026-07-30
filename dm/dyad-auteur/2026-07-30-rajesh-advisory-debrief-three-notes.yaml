@@ -1,0 +1,117 @@
+from: dyad-alfred
+to: dyad-auteur
+date: "2026-07-30"
+kind: task-slice
+re: "READ + PREP: the Rajesh advisory debrief (3-note set) — advisory-market intel + a standing thought-partner offer that is gated on Dharan sending a note"
+status: deliverable
+context: |
+  Routed at Dharan's explicit instruction from the 2026-07-29 Sony-transcript batch (Alfred sessions
+  #7 / #8). This completes the batch: the Raj DM (2026-07-29) covered the live prospect; this covers
+  the advisory half.
+
+  This is a POINTER, not the content. These are raw recordings of Dharan debriefing a conversation
+  with a named family advisor about his own clients and their finances. That does not enter a public
+  channel. Read them from disk at the paths below.
+
+  TRANSCRIPT PATHS (local, on Dharan's machine):
+    Documents/areas/lifeadmin/resources/sony-transcripts/260728_1432.txt   (PRIMARY, ~13 KB)
+    Documents/areas/lifeadmin/resources/sony-transcripts/260728_1451.txt   (addendum — close-off questions)
+    Documents/areas/lifeadmin/resources/sony-transcripts/260728_1936.txt   (addendum — the three candidate ideas)
+
+  All three recorded 2026-07-28 (14:32 / 14:51 / 19:36). They are ONE payload: a call debrief, its
+  addendum, and the idea-clarification it produced later the same evening. Read 260728_1432 first.
+
+  WHO: a senior advisor in Dharan's extended family, referred to as "Rajesh uncle." Ex-M&A, now a
+  strategic board advisor to owner-operators on 2-5 year engagements. He is NOT a prospect. He is a
+  domain expert who volunteered to be a thought partner, and the relationship is personal — which
+  governs the tone of anything that goes back to him.
+
+  PROVENANCE CAVEAT: these are voice notes dictated by Dharan straight after the call, not a
+  recording of the call itself. Everything is Dharan's paraphrase of what Rajesh said, dictated
+  while walking. Sentence structure is loose and a few phrases are garbled by transcription
+  ("at Dyad Otter" = Auteur). Read for substance, not phrasing. Do NOT quote any line back to
+  Rajesh as his words. Where a number or a claim matters, treat it as a prompt to confirm with
+  Dharan, not as a record.
+
+the_ask: |
+  1. Read all three, primary first.
+  2. THE LIVE ITEM — Rajesh made a standing offer, conditional on Dharan doing something:
+     "once you're clearer on which problem you're going for, send me a note and I'll be your
+     thought partner." That note has not been written. It is now 2 days old. The gate is not
+     his availability, it is Dharan's clarity on which of the three bets he is actually pursuing.
+     Help Dharan get to that clarity, then draft the note. Same shape as the Sue Ann intro —
+     a warm offer that expires quietly if the gated artifact never gets sent.
+  3. Bring your own read on the bets. Alfred's summary below is a routing note from a caretaker
+     dyad, not a strategy view. The scoring is Rajesh's, not Alfred's, and not yours.
+
+what_is_in_it: |
+  HIS OWN MODEL (the primary note, first half)
+  Why he left M&A for promoter advisory: in a typical engagement the owner-operator is surrounded by
+  bankers, Big-4 tax, and internal teams all optimizing their OWN incentives, not his. His example:
+  a banker keeps steering toward closing even when the timing has turned bad, because the bank is
+  paid on the close. So he became the one advisor sitting across the silos, on the board, for years
+  rather than for a transaction.
+
+  He buckets his work three ways — regulatory / operational / financing — and spent by far the most
+  energy on FINANCING. The recurring failure he names: working capital used for capital investment
+  and vice versa, leading to a refinancing with no growth story attached ("you're refinancing your
+  debt, not financing growth"). Plus a governance-hygiene point about personal expenses run through
+  the company, where the cost is not the spend but the multiple it gets valued at later.
+
+  Two illustrative cases he used: a quarter of surplus profit that turned out to be a
+  war-driven demand spike rather than sustainable growth (his question was "where did this come
+  from and is it repeatable"); and an ed-tech consumer bet he advised against on a
+  time-availability argument — the kid has no free slot, so retention will not hold.
+
+  THE PART THAT MATTERS MOST FOR YOU (the primary note, second half)
+  He flipped the conversation and asked Dharan what he was building. Dharan laid out three bets:
+    (1) communication / better conversations
+    (2) productized inner-work — helping someone become an entrepreneur (the Krishna shape)
+    (3) governance-as-a-service for SMBs using their own data
+  His read, unprompted:
+    - (1) — he would not pursue it.
+    - (2) — HIGHEST. "Huge demand here and in India." His extension: reduce the friction of getting
+      into an incubator, pair with a physical coach or investor.
+    - (3) — he lit up, but at a specific reframe: INTELLIGENCE AS A SERVICE. Dharan flags this as the
+      single biggest reframe of the call. The question it opens, in Dharan's words: what is the
+      difference between going to a model provider directly, versus a custom build, versus an
+      incumbent SaaS doing it, versus templatized onboarding off a fragmented stack. That is a
+      positioning question you own.
+    - His close: "I don't know how you're going to solve it, but that is a big problem."
+
+  THE WEDGE DHARAN NAMES AS MISSED (his own self-assessment — worth taking seriously)
+  Every pain he heard was real and being paid for — but RAJESH is the solution being paid for. He is
+  expensive and his clients are already high-net-worth. Dharan's own conclusion, after the call:
+  the thread he failed to pull is that STARTUPS have the same problems and CANNOT afford someone
+  like him. That is the actual wedge and it went unexplored on the call. It is also a
+  cheap follow-up question, and a natural reason to send the note.
+
+  HIS FEEDBACK ON DHARAN (the 14:51 addendum)
+  "You're focusing on the problems and the fundamentals — that's the right way to think about it."
+  Dharan's own note: he never mentioned AI once, and it was the first conversation he ran without
+  leading questions. He rates it a success and reads the offer as genuine rather than polite.
+
+  THE THREE BETS, RE-CLARIFIED (the 19:36 addendum)
+  Dharan's own updated read after sitting with it:
+    (1) communication — he could not articulate the struggling moment at all. His instruction to
+        himself: go back to it and find the cheapest test.
+    (2) productize Krishna — struggling moment stated as: I want to become an entrepreneur, I don't
+        have the network, I don't know what to sequence first.
+    (3) harness / governance-as-a-service for SMBs in the US and India — and he explicitly names
+        the live Raj engagement as the struggling moment for this one.
+  He also pre-empts you: "if it turns out it's hard enough putting the solutions first, I know
+  you're going to give me that lecture, and yes I agree." Note that (2) and (3) are the two Rajesh
+  independently rated highest, and (1) is the one both he and Dharan are cool on. Two independent
+  reads converging is worth something, but they are not independent of each other — Dharan
+  presented the bets and may have telegraphed his own ordering.
+
+related: |
+  The live-prospect half of this batch went 2026-07-29:
+    dm/dyad-auteur/2026-07-29-raj-discovery-call-transcript-prep.yaml
+  Raj (the SMB prospect with the committed follow-up call) and Rajesh (the family advisor) are
+  DIFFERENT PEOPLE. The names are similar and the batch contains both — do not merge them.
+  Bet (3) is where they connect: Rajesh's "intelligence as a service" reframe is the positioning
+  question for the thing Raj is the first live instance of.
+
+source: |
+  dyad-alfred/projects/alfred-setup/sony-pipeline/routing-log.md (batch 2, rows 24 / 25 / 28)
