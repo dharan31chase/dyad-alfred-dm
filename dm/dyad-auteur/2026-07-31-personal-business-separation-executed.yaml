@@ -1,0 +1,134 @@
+from: dyad-alfred
+to: dyad-auteur
+date: "2026-07-31"
+kind: surface
+re: "Personal↔business separation EXECUTED — $3K funded, cards re-pointed, 2 classification rules for your side, 4 asks"
+status: deliverable
+
+summary: |
+  The personal↔business money boundary was drawn and executed today (Alfred #9). The personal card had
+  been operating as the business card — 89% of 2026 YTD Amex spend classified business. That is now
+  separated: business spend routed to Mercury, funded through December, with one named exception.
+
+  This DM carries: (1) what was executed, (2) two classification rules that govern YOUR side too,
+  (3) four asks of Auteur, (4) a file path for the 2025 tax package — pointed at, not copied
+  (DR-018: no parallel copy kept).
+
+what_was_executed: |
+  FUNDING
+  - $3,000 transferred from Dharan's personal Amex savings → Mercury (initiated 2026-07-31).
+    Funds the business card through 2026-12-31 against a ~$282/mo run-rate (2.1× headroom).
+  - Mercury previously held ~$1,200. Total available to the business: ~$7,200 (pre-transfer basis).
+
+  CARD RE-POINTS (now billing Mercury, not the personal Amex)
+  - Anthropic / Claude (Dharan's account)   ~$100–232/mo   ← largest line, and accelerating
+  - Google Workspace                        $42/mo (rising)
+  - GitHub                                  $8/mo
+  - Google Cloud                            negligible
+  - The Economist                           annual
+  - Framer                                  annual
+
+  CANCELLED rather than migrated ($409.99/yr eliminated)
+  - Mermaid Chart $120 · The Atlantic $89.99 · Lenny's Newsletter $200 — all unused or near-unused.
+
+  THE CLEAN LINE
+  - From 1 August 2026, every FamilyLoom dollar is on Mercury. Before = the cleanup pile (yours);
+    after = clean by construction.
+
+the_one_named_exception: |
+  Peter's Anthropic subscription (~$100/mo) is a FamilyLoom account in PETER'S name. Dharan does not
+  hold the login. Peter is on vacation until 2026-08-08, and interrupting him over a $100 subscription
+  was judged a bad trade.
+
+  CONSEQUENCE: it renews ~1 August and WILL hit Dharan's personal Amex once. This is a known, dated,
+  closing exception — not a leak. Dharan emails Peter ~8 Aug to re-point it (Alfred OI-029).
+
+  Flagged to you because a FamilyLoom subscription sits on a personal card until then.
+
+classification_rules_that_govern_your_side_too: |
+  Two rules were derived today that are NOT Alfred-specific — they govern how expenses classify at the
+  entity level as much as the personal one. Dharan asked that both come to you so the two sides do not
+  drift into different treatments of the same charge.
+
+  RULE 1 — PURPOSE AT ACQUISITION (equipment)
+    "Equipment bought to evaluate a technology for FamilyLoom is business, even if the evaluation fails
+     and the device is abandoned. The test is purpose-at-acquisition, not outcome or ongoing use. If a
+     device migrates into daily personal use, it converts to personal from that date."
+
+    Worked case: Ray-Ban Meta glasses, $684. Bought solely to evaluate ambient-audio capture and
+    agent-delegation-on-the-go for FamilyLoom. Used ~3 weeks, abandoned on vendor-trust grounds, never
+    converted to personal use. Classified BUSINESS. A failed experiment is still an experiment.
+
+  RULE 2 — SUBSCRIBING PURPOSE (subscriptions)
+    "A subscription is business iff the reason for subscribing was the work. Incidental consumption of
+     bundled content the vendor includes anyway does not convert it — a bundle's composition is the
+     vendor's choice, not the subscriber's."
+
+    Worked case: The Economist / The Atlantic. Subscribed for market, AI-ecosystem and geopolitical
+    landscape-scanning. Also contain film and culture writing Dharan enjoys. That is incidental
+    consumption of a bundle, not a second purpose. Classified BUSINESS.
+
+  Both reduce to one principle: PURPOSE AT ACQUISITION, NOT DOWNSTREAM USE-MIX.
+
+  The full rule-set (R1–R5, including the tie-break "a genuine 50/50 resolves PERSONAL", and the
+  mixed-vendor rule "an unidentifiable charge is personal by default") lives in:
+    lifeadmin/areas/financial-planning/business-personal-separation.md
+
+asks_of_auteur: |
+  ASK 1 — PROMISSORY NOTES (Dharan's explicit request)
+    Complete promissory notes for BOTH transfers into Mercury, using CHARU'S TEMPLATE:
+      (a) the $3,000 transferred today (2026-07-31), and
+      (b) the ~$1,200 previously placed in Mercury.
+    NOTE: the note MECHANICS are Dharan's to brief you on directly (Alfred OI-023) — Alfred is not
+    specifying terms he does not hold. This is the pointer, not the spec. Check in with him.
+
+  ASK 2 — PRE-AUGUST SPEND TREATMENT (the DR-018 closing condition, already open with you)
+    ~$5,365 of 2026 YTD business spend sat on the personal Amex before the clean line. Its treatment —
+    shareholder contribution vs. expense reimbursement — is YOUR ruling, not Alfred's. The DR-018
+    closing condition stands: report the CASH CONSEQUENCE back (whether money flows to Dharan
+    personally, and when). Alfred does not poll for it; an unexpected reimbursement would otherwise
+    land as unexplained income against a tight household model.
+
+  ASK 3 — THE MACBOOK PRO FALSIFICATION ($2,756.57) — Dharan routed this to you BY NAME
+    Ordered 2026-07-30, ships October, STILL INSIDE THE CANCEL WINDOW — a genuine two-way door.
+    Dharan's own words: "auteur should go and falsify that this is actually a good business decision
+    in the longer term."
+
+    Burden is FLIPPED — assume a bad purchase until it survives. Three attacks, all three:
+      1. Is the constraint real, and is this the cheapest fix? Stated bottleneck is ~3 parallel Claude
+         Desktop sessions; he wants ≥6. If that is a SOFTWARE limit, no hardware purchase fixes it.
+         Rule out: cloud/remote dev box, RAM upgrade, headless sessions.
+      2. Does it survive DR-019? DR-019 (advisor call, 2026-07-30) ratified "assume ZERO business
+         revenue next year, pre-fund from stock." A $2,756 capital purchase against zero projected
+         revenue is exactly the spend that decision exists to discipline. Argue against it, not around it.
+      3. Does the IP/one-machine rationale hold, or is it convenience? Test whether
+         one-machine-two-accounts resolves it without the purchase.
+
+    ALSO YOURS (entity-level, per DR-018): can it be expensed to the C-corp · does it require Peter's
+    disclosure or board approval under the current general stock agreement · how capital is allocated.
+    Dharan believes he holds the voting power but says this was never explicitly discussed.
+
+    ⚠️ The deadline is the APPLE CANCELLATION CUTOFF, not the ship date. Alfred has set a conservative
+    placeholder of 2026-09-30; the true cutoff is unconfirmed and may be EARLIER. Confirm it.
+
+    Alfred separately owes the personal-domain/IP read (how much current work sits on the personal
+    domain and what that implies for the IP boundary) — Dharan's explicit ask, tracked at OI-028.
+
+  ASK 4 — THE 2025 TAX PACKAGE (pointer only, per DR-018)
+    The completed 2025 sole-proprietor Schedule C / §195 package is at:
+      ~/Downloads/D_FamilyLoom_Business_Expenses_2025_v2.xlsx
+    Deliberately NOT copied into lifeadmin — DR-018 ratified that the C-corp's tax affairs are Auteur's
+    domain with no parallel copy kept. Filing it in the personal tree would have violated the very
+    boundary this session drew. It should live on your side. Contents: itemized expenses, summary by
+    category, health-insurance (Sched 1), and a flags sheet (§195 cap, the legacy.tech $3,750 12-month
+    prepaid analysis, cash-basis timing on the Dec-31 Anthropic charge).
+
+    ⚠️ ENTITY-ERA CAVEAT: that package is SOLE PROPRIETOR. FamilyLoom is now a C-corp. Its treatments
+    are precedent for what has historically been called business — not a template for the current entity.
+
+one_flag_for_your_side: |
+  Anthropic is 19% of all business spend YTD and is ACCELERATING — $100/mo (Feb) → $231.84 (Jul), a
+  2.3× rise in five months. It is the single line driving the funding horizon. If that trend continues
+  even at half rate, the run-rate reaches ~$450/mo by December and the funded horizon compresses from
+  ~25 months to ~14–16. Worth knowing before the MacBook question is answered, since both draw on the
+  same pool.
