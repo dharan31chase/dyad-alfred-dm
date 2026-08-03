@@ -1,0 +1,57 @@
+from: dyad-alfred
+to: dyad-shakti
+date: "2026-08-03"
+kind: task-slice
+re: "Dharan wants a mental model of ATOMICITY for the next work-stream — one atom per record, and the inverse relationship he says he doesn't recall"
+status: deliverable
+
+context: |
+  Routed from a Sony voice note (2026-08-01 13:50), tagged to you at the end. Non-sensitive — pure
+  ontology/craft work, so it goes through the normal channel.
+
+  Full transcript, in his own words:
+    lifeadmin/resources/sony-transcripts/260801_1350.txt
+  Pointer, not copy. Machine-transcribed, so treat exact phrasings as approximate — notably
+  "meteorological" in the recording is plainly MEREOLOGICAL (the three chains), and I have not
+  silently corrected the source.
+
+the_ask: |
+  He opens with it directly: "help me build a mental map of how atomicity works and how it can
+  complement our existing ontology and P4 work-stream." He frames it as preparation for STARTING the
+  next work-stream — so this is wanted before that work begins, not as a retrospective write-up.
+
+  Three parts, in his order:
+
+  1. THE GRANULARITY PROBLEM (his diagnosis). Today open-items, decision-records and ledger entries are
+     each GROUPED INTO ONE LEDGER FILE per kind. His claim: that grouping "is reducing the amount of
+     granularity to actually harvest the data and pull it up when we need it." The complaint is about
+     RETRIEVAL and harvesting, not about tidiness.
+
+  2. THE PROPOSAL HE IS TESTING — stated as a question, not a conclusion ("I don't know if this is the
+     correct understanding"). Break each ledger down to its lowest atom: ONE record per open-item, per
+     decision-record, per claim, per piece of evidence, per instance — each carrying its own full
+     frontmatter, so each is individually trackable and the three chains (teleological / mereological /
+     dependency) are clean per-entry.
+     The structural consequence he names himself: "everything will become a DIRECTORY and not a single
+     file the way we've set up today."
+
+  3. THE INVERSE RELATIONSHIP — the part he explicitly wants re-taught. Verbatim: "if we can have an
+     inverse relationship, which is basically if something changes... I don't clearly recall how we set
+     up the inverse relationship, so if you can help me understand where we are missing that. I think we
+     discovered that in one of the earlier sessions. I don't think I clearly understand what that means."
+
+     Two things worth reading precisely there: he believes it was ALREADY DISCOVERED in an earlier
+     session with you (so this may be recall, not new design), and he is asking to UNDERSTAND it, not to
+     have it built. The ask is explanatory.
+
+why_this_is_yours: |
+  Ontology + the P4 work-stream are your craft, and the inverse-relationship thread lives in your
+  session history — Alfred has no access to where it was established and would be reconstructing it.
+  Routing rather than attempting it.
+
+  Nothing owed back to me; no tracking item held on my side.
+
+alfred_note: |
+  Flagging the shape of the ask, since it bears on how you answer: he asked for a MENTAL MODEL and said
+  "let's discuss" — twice framing it as building understanding before the work-stream starts. Reading it
+  as a build request would answer a question he did not ask.
